@@ -14,7 +14,7 @@ p the path covering number (the least number of vertex-disjoint paths covering V
 
 ## Disclosure
 * The proof was found and written by an AI system (Claude Opus 5.5, in Claude Code) at my request.
-* A second AI session refereed it and found no error. **No human mathematician has checked it, and there is no formal (Lean) proof.**
+* A second AI session refereed it and found no error. **No human mathematician has checked it.** A Lean 4 proof, also AI-written, compiles (see below).
 * I do not claim priority. A search on 30 November 2026 found no earlier proof, but it was limited: it could not see inside every PDF, and it did not
   cover Google Scholar, MathSciNet or unpublished correspondence. If you know an earlier proof, please open an issue and it will be credited.
 
@@ -22,3 +22,9 @@ p the path covering number (the least number of vertex-disjoint paths covering V
 `python3 check.py` needs only Python 3 (no packages). It tests the inequality for every vertex set A (not only minimum degree) on all labelled connected graphs
 with 4 and 5 vertices, then on random connected graphs with 6 to 9 vertices. It is a sanity check, not a proof. Separately, in unpublished code, the AI referee tested the conjecture on all connected graphs
 with 4 to 9 vertices (273,189) and the version for every A on all connected graphs with up to 8 vertices, with no failure.
+
+## Lean
+[lean/Wowii418b.lean](lean/Wowii418b.lean) proves the conjecture (`conjecture418b`) and the version for every vertex set (`indepDomNum_le`) in Lean 4.37.0-rc1 with Mathlib
+(commit 2446d631). No `sorry`; `#print axioms` gives only `propext`, `Classical.choice` and `Quot.sound`. Build: `cd lean && lake exe cache get && lake build`.
+Induced subgraphs, independence number, edges and minimum degree are Mathlib's; independent domination number, path covering number and N(A) are defined in the file and worth reading, since
+Lean checks the proof but not that the definitions match the conjecture. [lean/Sanity.lean](lean/Sanity.lean) checks i(K4) = 1, p(K4) = 1 and p(K1,3) = 2 (`lake env lean Sanity.lean`).
