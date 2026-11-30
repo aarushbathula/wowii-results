@@ -10,6 +10,9 @@ Let G be a connected graph on n > 3 vertices and A its set of minimum-degree ver
 Here i is the independent domination number, α the independence number, N(A) the union of the open neighbourhoods of the vertices of A, and
 p the path covering number (the least number of vertex-disjoint paths covering V), following the list's own definitions 7, 5, 46 and 12.
 
+**Previously known** (comment on the official list, 8 December 2010): the case |E(G[N(A)])| = 0, and the case |A| − 1 ≤ |E(G[N(A)])| · p(G), which follows from
+Conjecture 418a, i(G) ≤ α(G[V−A]) + |A| − 1 (marked proven there, crediting W. Goddard). That left 0 < |E(G[N(A)])| · p(G) < |A| − 1. The proof here covers all cases at once and does not use 418a.
+
 **Result.** The conjecture is true, and the same proof works for *every* set A of vertices. See [PROOF.md](PROOF.md).
 
 ## Disclosure
