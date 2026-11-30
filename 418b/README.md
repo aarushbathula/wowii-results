@@ -18,8 +18,9 @@ Conjecture 418a, i(G) ≤ α(G[V−A]) + |A| − 1 (marked proven there, crediti
 ## Disclosure
 * The proof was found and written by an AI system (Claude Opus 5.5, in Claude Code) at my request.
 * A second AI session refereed it and found no error. **No human mathematician has checked it.** A Lean 4 proof, also AI-written, compiles (see below).
-* I do not claim priority. A search on 30 November 2026 found no earlier proof, but it was limited: it could not see inside every PDF, and it did not
-  cover Google Scholar, MathSciNet or unpublished correspondence. If you know an earlier proof, please open an issue and it will be credited.
+* **Not the first proof.** Siddhant Dubey's gist (dated 23 July 2026 by GitHub) already states a proof of 418b for every vertex set A, in outline:
+  https://gist.github.com/siddhantdubey/22f22a7a23db5174ee59e32eaa8724aa. I missed it when this repository was published on 30 November 2026. The proof here was found without it; the argument is
+  related (separating vertices along a path cover) but not the same in detail.
 
 ## Checking
 `python3 check.py` needs only Python 3 (no packages). It tests the inequality for every vertex set A (not only minimum degree) on all labelled connected graphs
