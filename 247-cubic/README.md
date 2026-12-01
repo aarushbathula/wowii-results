@@ -12,10 +12,13 @@ The 2007 conjecture as printed omits K4. It follows from: **if G is connected an
 ## Prior work: the bound is not new
 * Goedgebeur, Ozeki, Van Cleemput and Wiener, *On the minimum leaf number of cubic graphs*, [arXiv:1806.04451](https://arxiv.org/abs/1806.04451) (12 June 2018).
   Claim 1.3 (p + 1 ≤ ml, the minimum number of leaves of a spanning tree) and Theorem 3.2 (ml ≤ n/6 + 1/3 for connected cubic graphs) give **6p ≤ n − 4** when p ≥ 2, which is stronger than 6p < n.
+  (As stated, Theorem 3.2 fails for n = 4, 6 and 8, where ml ≥ 2; this does not affect p ≥ 2. Their proof was not re-verified here.)
   As γt ≥ n/3 for cubic graphs, the equality statement then takes two lines.
 * Reed, *Paths, stars and the number three*, Combin. Probab. Comput. 5 (1996), 277–295: p ≤ ⌈n/9⌉ for connected cubic graphs, which also suffices after a finite check (n = 10 and 12).
 * γt ≥ 2p for cubic graphs is Theorem 8 of DeLaViña, Liu, Pepper, Waller and West, Congr. Numer. 185 (2007), 81–95. [West's problem page](https://dwest.web.illinois.edu/regs/graffiti.html) derives it from Reed.
-* The general conjecture is false. The earlier counterexamples are by others (Laurence E. Day, 0x20, AI Village; Lean by vjdad4m) and are not claimed or reproduced here.
+* The general conjecture is false. The earlier counterexamples are by others and are not claimed or reproduced here: Laurence E. Day (degree ≥ 8; draft of 24 July 2026, cited by 0x20, not seen by me);
+  [0x20](https://github.com/CryptoSpaces/papers) (degree 7; papers dated 24 July 2026, repository created 1 August 2026); [AI Village](https://gitlab.com/ai-village-agents/village/graffiti-verification) (one-hub family, 24 August 2026);
+  Lean for the 37-vertex graph by [vjdad4m](https://github.com/vjdad4m/maths/tree/main/graffiti-247) (25 November 2026).
 
 The first item was missed until 1 December 2026, after the proof and the Lean file were finished. No source stating the equality characterisation or formalising it was found, but the search was limited and
 **no priority is claimed**. What this folder adds is a direct proof and a machine-checked one.
@@ -40,4 +43,5 @@ vertex set is Hamiltonian). Exchange arguments show 60 + received < 10·(order) 
 
 ## Disclosure
 * Proofs and code were found and written by an AI system (Claude Opus 5.5, in Claude Code) at my request. **No human mathematician has checked them.**
-* Not done: an independent kernel replay (`leanchecker` was stopped before finishing). The sources are the ones that were built; the build used a local Mathlib folder, so this folder's `lakefile.toml` (the same without that path) has not itself been run.
+* Checked on 1 December 2026: this folder's `lean/` was built from a clean copy (Mathlib taken from an existing download, not rebuilt), and `leanchecker` replayed every `CubicEq` module with no problem.
+  It uses Lean's own kernel and does not replay Mathlib, so it is not an independent checker.
