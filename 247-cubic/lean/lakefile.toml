@@ -1,0 +1,9 @@
+name = "cubicEq"
+defaultTargets = ["CubicEq"]
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "2446d631e90645eb3fd41d319559133852a09af4"
+[[lean_lib]]
+name = "CubicEq"
+globs = ["CubicEq.+"]
