@@ -1,6 +1,6 @@
 # Conjecture 247 for cubic graphs: the equality case, in Lean 4
 
-**Aarush Bathula**, 1 December 2026. Found and written by an AI system; see the disclosure below.
+AI-assisted result by **Aarush Bathula**, 1 December 2026. The proof and Lean code were found and written by an AI system (Claude Opus 5.5); see the disclosure below.
 
 For a finite simple graph G, let p be the path covering number and γt the total domination number. Conjecture 247 of
 [Written on the Wall II](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) says γt ≥ 2p for connected regular graphs.
